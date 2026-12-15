@@ -3,6 +3,22 @@
 <meta name="theme-color" content="#17231f"><meta name="description" content="Catálogo Audiovisual Internacional de la Masonería">
 <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
 <title>CAVIM | Catálogo Audiovisual</title></head><body>
+<section id="access-gate" class="access-gate" aria-labelledby="access-title">
+  <div class="access-panel">
+    <div class="access-mark">CAVIM</div>
+    <div class="access-eyebrow">ACCESO AL ARCHIVO</div>
+    <h1 id="access-title">Ingresa la Invocación Correcta</h1>
+    <p>Introduce la clave de acceso para ingresar al catálogo.</p>
+    <form id="access-form">
+      <label for="access-key">Invocación</label>
+      <input id="access-key" name="access-key" type="password" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+      <button type="submit">Ingresar</button>
+      <p id="access-error" class="access-error" role="alert" hidden>La invocación ingresada no es correcta.</p>
+    </form>
+    <div class="access-foot">Catálogo Audiovisual Internacional de la Masonería</div>
+  </div>
+</section>
+<div id="app-shell" hidden>
 <header class="hero"><div class="brand">CAVIM <span>ARCHIVO AUDIOVISUAL</span></div><h1>Catálogo Audiovisual<br>Internacional de la Masonería</h1><p>Películas · Series · Documentales · Archivos</p><div class="stats"><div><b id="total">0</b><small>registros</small></div><div><b>Global</b><small>cobertura</small></div><div><b>2026</b><small>edición inicial</small></div></div></header>
 <main><section class="intro"><div><div class="eyebrow">ARCHIVO DE INVESTIGACIÓN</div><h2>Explorar el catálogo</h2><p>Registros documentados sobre masonería, sus representaciones audiovisuales y asociaciones fraternales relacionadas. Cada ficha distingue evidencia, recreación y disponibilidad.</p></div></section>
 <section class="filters"><input id="q" type="search" placeholder="Buscar título, país, tema o descripción…"><select id="format"><option value="">Todos los formatos</option></select><select id="country"><option value="">Todos los países</option></select><select id="ritual"><option value="">Toda relación ritual</option><option>R1</option><option>R2</option><option>R3</option><option>R4</option><option>R5</option><option>R6</option><option>N/A</option></select><label class="check"><input type="checkbox" id="verified"> Solo con fuente institucional/oficial</label></section>
@@ -10,4 +26,5 @@
 <section class="method"><h2>Claves de clasificación</h2><div class="legend"><p><b>R1</b> Registro auténtico institucional</p><p><b>R2</b> Testimonio directo</p><p><b>R3</b> Recreación histórica</p><p><b>R4</b> Ficción ritual</p><p><b>R5</b> Fuentes rituales reproducidas</p><p><b>R6</b> Simbolismo y referencias</p></div><p class="note">La presencia de una obra en el catálogo no certifica la exactitud de sus afirmaciones. Los enlaces y la disponibilidad pueden variar por país. B'nai B'rith se incluye como asociación fraternal judía comparativa, no como obediencia masónica.</p></section>
 <footer><b>CAVIM</b> · Edición inicial 2026 · Catálogo en desarrollo <span id="offline"></span></footer></main>
 <div id="modal" class="modal" hidden><div class="sheet"><button class="close" id="close">×</button><div id="detail"></div></div></div>
-<script src="data.js"></script><script src="app.js"></script></body></html>
+</div>
+<script src="access.js"></script><script src="data.js"></script><script src="app.js"></script></body></html>

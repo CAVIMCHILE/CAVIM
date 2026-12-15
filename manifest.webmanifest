@@ -6,9 +6,5 @@
   "background_color": "#f3f1eb",
   "theme_color": "#17231f",
   "lang": "es",
-  "description": "Catálogo documental internacional de producciones audiovisuales relacionadas con la masonería.",
-  "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
-  ]
+  "description": "Catálogo documental internacional de producciones audiovisuales relacionadas con la masonería."
 }
